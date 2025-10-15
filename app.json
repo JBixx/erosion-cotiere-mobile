@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "Erosion_Cotiere-mobile",
+    "name": "",
     "slug": "Erosion_Cotiere-mobile",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/Logo.jpg",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
